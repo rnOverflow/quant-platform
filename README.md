@@ -124,6 +124,6 @@ Provide a [Groq API key](https://console.groq.com) in the Reports page to enable
 
 ---
 
-## 📄 License
+##  License
 
 MIT — built for portfolio showcase and interview preparation.
