@@ -1,6 +1,6 @@
-# QuantEdge — Institutional Portfolio Analytics Platform
+# QuantEdge — Portfolio Analytics Platform
 
-> **Full-stack quantitative finance platform** built for Goldman Sachs 2027 Analyst interviews and institutional-grade portfolio risk management.
+> **A full-stack learning project** for exploring portfolio analytics and risk management. Not intended for real investment decisions.
 
 ![Stack](https://img.shields.io/badge/stack-FastAPI%20%7C%20React%20%7C%20TypeScript-blue)
 ![Analytics](https://img.shields.io/badge/analytics-MPT%20%7C%20VaR%20%7C%20Monte%20Carlo-gold)
@@ -10,10 +10,10 @@
 
 ## 🏦 Overview
 
-QuantEdge is a production-quality, Bloomberg Terminal-inspired investment analytics platform featuring:
+QuantEdge is a learning project: a Bloomberg Terminal-inspired investment analytics app featuring:
 
 - **Real financial computations** — every metric is mathematically implemented
-- **Institutional UI/UX** — dark glassmorphism, animated counters, interactive Recharts
+- **Dashboard UI** — dark glassmorphism, animated counters, interactive Recharts
 - **Full-stack architecture** — FastAPI backend + React/TypeScript frontend
 - **Docker-ready** deployment
 
@@ -74,6 +74,16 @@ npm run dev
 
 Open http://localhost:5173
 
+### Running the tests
+
+The backend tests use made-up prices, so they need no network connection:
+
+```bash
+cd backend
+pip install -r requirements.txt pytest
+python -m pytest tests
+```
+
 ---
 
 ## 📊 Financial Math
@@ -120,7 +130,7 @@ quant-platform/
 
 ## 🤖 AI Reports
 
-Provide a [Groq API key](https://console.groq.com) in the Reports page to enable institutional AI commentary powered by LLaMA 3. Without a key, template-based commentary is used automatically.
+Provide a [Groq API key](https://console.groq.com) in the Reports page to enable AI commentary powered by LLaMA 3. Without a key, template-based commentary is used automatically.
 
 ---
 

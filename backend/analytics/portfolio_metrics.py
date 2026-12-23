@@ -69,6 +69,8 @@ def fetch_price_data(
     if isinstance(prices, pd.Series):
         prices = prices.to_frame(name=tickers[0])
     prices.columns = [str(c) for c in prices.columns]
+    # yfinance sorts columns alphabetically; callers match weights by position
+    prices = prices[tickers]
     return prices.dropna(how="all")
 
 
